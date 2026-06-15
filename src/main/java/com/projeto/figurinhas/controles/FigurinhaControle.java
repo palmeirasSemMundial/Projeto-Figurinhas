@@ -70,7 +70,7 @@ public class FigurinhaControle {
     @DeleteMapping("/minha-colecao/{id}")
     public ResponseEntity<Void> remover(@PathVariable Long id) {
         servico.removerRegistro(id);
-        return ResponseEntity.noContent().build();
+        return ResponseEntity.noContent().build(); 
     }
 }
 
